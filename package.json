@@ -1,0 +1,23 @@
+{
+  "name": "smart-medical-backend",
+  "version": "1.0.0",
+  "description": "Smart Medical System - Backend API",
+  "main": "Main-Server-File-server.js",
+  "scripts": {
+    "start": "node Main-Server-File-server.js",
+    "dev": "node Main-Server-File-server.js",
+    "init-db": "node init-db.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-sesv2": "^3.1029.0",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "crypto": "^1.0.1",
+    "dotenv": "^17.3.1",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.0",
+    "node-cron": "^3.0.2",
+    "nodemailer": "^8.0.5",
+    "sqlite3": "^5.1.6"
+  }
+}

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Add Patient | Smart Medical Healthcare System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: '#0f766e',
+              secondary: '#0284c7'
+            }
+          }
+        }
+      }
+    </script>
+    <link rel="stylesheet" href="css/style.css?v=20">
+  </head>
+  <body>
+
+    <header class="site-header">
+      <div class="site-header-inner">
+        <a href="index.html" class="brand-link">
+          <span class="brand-mark">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" d="M12 6v12m6-6H6"></path>
+            </svg>
+          </span>
+          <span>
+            <span class="brand-name">SMHS</span>
+            <span class="brand-sub">Patient Registration</span>
+          </span>
+        </a>
+        <a href="index.html" class="btn btn-secondary btn-sm">Home</a>
+      </div>
+    </header>
+
+    <main class="max-w-xl mx-auto px-4 py-10 sm:py-14 animate-fade-in">
+      <div class="glass-card">
+        <div class="flex items-start justify-between gap-4 mb-6 pb-5 border-b border-slate-100">
+          <div>
+            <span class="badge badge-info mb-2">New Record</span>
+            <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Add Patient</h1>
+            <p class="text-slate-500 text-sm mt-1">Register a new patient directly into the clinic system.</p>
+          </div>
+          <div class="w-12 h-12 rounded-2xl bg-sky-50 border border-sky-200 text-sky-600 flex items-center justify-center flex-shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z"></path></svg>
+          </div>
+        </div>
+
+        <form id="addPatientForm" class="space-y-5">
+          <div>
+            <label class="form-label" for="patientName">Patient Full Name</label>
+            <input type="text" id="patientName" placeholder="John Doe" required class="form-input">
+          </div>
+
+          <div class="grid grid-cols-2 gap-4">
+            <div>
+              <label class="form-label" for="patientAge">Age</label>
+              <input type="number" id="patientAge" placeholder="e.g. 45" min="1" max="120" required class="form-input tabular-nums">
+            </div>
+            <div>
+              <label class="form-label" for="patientGender">Gender</label>
+              <select id="patientGender" required class="form-input cursor-pointer">
+                <option value="">Select Gender</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label class="form-label" for="patientIssue">Specialization Needed / Primary Issue</label>
+            <select id="patientIssue" required class="form-input cursor-pointer">
+              <option value="">Select Category</option>
+              <option value="Dentist">Dentist related</option>
+              <option value="Neurologist">Neurological issue</option>
+              <option value="Cardiologist">Cardiology</option>
+              <option value="Orthopedic">Orthopedic</option>
+              <option value="General Physician">General Checkup</option>
+            </select>
+          </div>
+
+          <div class="pt-2 flex flex-col sm:flex-row gap-3">
+            <button type="submit" class="btn flex-1 btn-lg">
+              Submit Registration
+            </button>
+            <a id="addPatientCancelLink" href="doctor-dashboard.html" class="btn btn-secondary btn-lg text-center">
+              Cancel
+            </a>
+          </div>
+
+          <p id="patientMessage" class="message hidden"></p>
+        </form>
+      </div>
+    </main>
+
+    <script src="js/script.js?v=20"></script>
+  </body>
+</html>
